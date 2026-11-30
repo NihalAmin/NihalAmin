@@ -32,7 +32,7 @@ I build scalable web and mobile interfaces that ship: **Next.js** for the web, *
 | Role | Company | Period |
 |---|---|---|
 | Frontend Developer | IR Infotech | Mar 2025 to present |
-| Founding Frontend Developer | [LandMint](https://landmint.in) | 2026 |
+| Founding Frontend Developer | [LandMint](https://landmint.in) | Jan 2026 to Aug 2026 |
 
 ### 🚀 Featured work
 
