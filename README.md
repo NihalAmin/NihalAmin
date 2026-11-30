@@ -40,7 +40,7 @@ I build scalable web and mobile interfaces that ship: **Next.js** for the web, *
 |---|---|---|
 | **[LandMint](https://landmint.in)** · [iOS](https://apps.apple.com/in/app/landmint/id6770225321) · [Android](https://play.google.com/store/apps/details?id=com.customer.landmint) | Cross-platform real-estate marketplace with payments, maps and push notifications | Flutter, BLoC/Cubit, Firebase, Hive, Razorpay |
 | **[Zaash](https://zaash.io)** | AI-powered B2B go-to-market platform with resumable audit workflows and live dashboards | Next.js 15, TypeScript, TanStack Query, Tailwind |
-| **Memoring** | Voice-first task capture: speak a thought, get a reminder back at the right time | Flutter, Supabase, Riverpod, Hive |
+| **Memoring** · [Android](https://play.google.com/store/apps/details?id=com.irinfotech.memoring) | Voice-first task capture: speak a thought, get a reminder back at the right time | Flutter, Supabase, Riverpod, Hive |
 | **[Aarogya Sampark](https://aarogyasampark.com)** | Healthcare portal for appointments, wallet, labs and patient profiles | Next.js, React, Redux Toolkit, JWT |
 
 ### 🛠️ Tech stack
