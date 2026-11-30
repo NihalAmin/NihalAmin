@@ -80,7 +80,7 @@ I build scalable web and mobile interfaces that ship: **Next.js** for the web, *
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NihalAmin&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NihalAmin&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
 <img height="165" src="https://streak-stats.demolab.com/?user=NihalAmin&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 
 </div>
