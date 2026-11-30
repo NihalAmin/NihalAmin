@@ -21,17 +21,17 @@
 
 I build scalable web and mobile interfaces that ship: **Next.js** for the web, **Flutter** for mobile, and **TypeScript** throughout.
 
-- 🔭 Currently a frontend developer at **IR Infotech**, building **Research Made Easy**
+- 🔭 Currently a frontend developer at **IR Infotech**
 - 📱 Shipped production apps to the **App Store** and **Play Store**
 - 🤖 I use AI daily, in the products I build and in how I build them
-- 🎓 MCA, St. Aloysius Institute of Management & IT (2023 to 2025)
+- 🎓 MCA, St. Aloysius Institute of Management & IT
 - ⚡ Fun fact: big anime fan
 
 ### 💼 Experience
 
 | Role | Company | Period |
 |---|---|---|
-| Frontend Developer | IR Infotech (working on Research Made Easy) | Mar 2025 to present |
+| Frontend Developer | IR Infotech | Mar 2025 to present |
 | Founding Frontend Developer | [LandMint](https://landmint.in) | 2026 |
 
 ### 🚀 Featured work
